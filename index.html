@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Pulizia Cleaning Services | Reliable Cleaning Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #fcfdfd;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Smooth Scroll-triggered Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s cubic-bezier(0.215, 0.610, 0.355, 1);
+            will-change: transform, opacity;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Mobile drawer overlay transitions */
+        #mobile-menu {
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* Clean subtle background gradient */
+        .wave-bg {
+            background: radial-gradient(circle at top center, rgba(25, 135, 84, 0.03) 0%, transparent 70%);
+        }
+    </style>
+</head>
+<body class="text-gray-800 overflow-x-hidden wave-bg">
+
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-gray-100 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex justify-between items-center">
+            
+            <div class="flex items-center gap-2.5 cursor-pointer group">
+                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-[#0f5132] rounded-xl flex items-center justify-center text-white font-bold text-xl sm:text-2xl shadow-md">
+                    P
+                </div>
+                <div>
+                    <span class="text-lg sm:text-xl font-extrabold tracking-tight text-[#0f5132] block">PULIZIA</span>
+                    <span class="text-[9px] sm:text-[10px] font-bold tracking-widest text-gray-400 block -mt-1">CLEANING SERVICES</span>
+                </div>
+            </div>
+
+            <div class="hidden md:flex items-center gap-8 font-medium text-gray-600">
+                <a href="#home" class="hover:text-[#198754] transition-colors">Home</a>
+                <a href="#services" class="hover:text-[#198754] transition-colors">Our Services</a>
+                <a href="#contact" class="hover:text-[#198754] transition-colors">Contact</a>
+            </div>
+
+            <div class="hidden sm:flex items-center gap-4">
+                <a href="tel:+254716153593" class="text-sm font-semibold text-gray-600 hover:text-[#198754] transition-colors">
+                    <i class="fa-solid fa-phone mr-1"></i> +254 716 153 593
+                </a>
+                <a href="#contact" class="bg-[#198754] hover:bg-[#0f5132] text-white px-6 py-2.5 rounded-full font-semibold text-xs tracking-wide shadow-md transition-all">
+                    Book Today
+                </a>
+            </div>
+
+            <button id="menu-toggle" type="button" class="md:hidden p-2 text-gray-600 hover:text-[#198754] focus:outline-none transition-colors" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div id="mobile-menu" class="fixed inset-y-0 right-0 z-40 w-full max-w-xs bg-white shadow-2xl p-6 flex flex-col justify-between transform translate-x-full md:hidden border-l border-gray-100">
+        <div class="space-y-8">
+            <div class="flex items-center justify-between border-b border-gray-100 pb-4">
+                <span class="text-sm font-bold text-gray-400 tracking-widest uppercase">Navigation Menu</span>
+                <button id="menu-close" class="text-gray-400 hover:text-red-500 p-1"><i class="fa-solid fa-xmark text-xl"></i></button>
+            </div>
+            
+            <div class="flex flex-col gap-5 text-base font-semibold text-gray-700">
+                <a href="#home" class="mobile-nav-link flex items-center gap-3 hover:text-[#198754] p-2 rounded-xl hover:bg-green-50 transition-all"><i class="fa-solid fa-house text-sm w-5"></i> Home</a>
+                <a href="#services" class="mobile-nav-link flex items-center gap-3 hover:text-[#198754] p-2 rounded-xl hover:bg-green-50 transition-all"><i class="fa-solid fa-wand-magic-sparkles text-sm w-5"></i> Our Services</a>
+                <a href="#contact" class="mobile-nav-link flex items-center gap-3 hover:text-[#198754] p-2 rounded-xl hover:bg-green-50 transition-all"><i class="fa-solid fa-envelope text-sm w-5"></i> Contact & Location</a>
+            </div>
+        </div>
+
+        <div class="bg-gray-50 p-4 rounded-2xl border border-gray-100 text-center space-y-3">
+            <p class="text-xs font-bold text-[#0f5132] tracking-wide">Need Support Quickly?</p>
+            <a href="tel:+254716153593" class="block w-full bg-[#198754] text-white py-2.5 rounded-xl font-bold text-xs shadow"><i class="fa-solid fa-phone mr-1"></i> Call Desk</a>
+        </div>
+    </div>
+
+    <header id="home" class="relative pt-20 pb-16 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto flex flex-col items-center justify-center text-center min-h-[65vh]">
+        <div class="inline-flex items-center gap-2 bg-green-50 border border-green-200 text-[#0f5132] px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-6 shadow-sm">
+            <i class="fa-solid fa-sparkles text-emerald-600"></i> Reliable Cleaning Solutions
+        </div>
+        
+        <h1 class="text-4xl sm:text-6xl md:text-7xl font-black tracking-tight text-gray-900 leading-tight mb-6">
+            Because Every Corner <br class="hidden sm:block">Deserves <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#198754] to-emerald-600">CARE</span>
+        </h1>
+        
+        <p class="text-gray-600 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed mb-10">
+            We deliver spotless results and unmatched service, so you can enjoy a clean, healthy, and comfortable environment in your home or workspace.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
+            <a href="#contact" class="w-full sm:w-auto bg-[#0f5132] hover:bg-[#198754] text-white font-bold px-8 py-4 rounded-xl shadow-md transition-all flex items-center justify-center gap-2 text-sm">
+                <i class="fa-solid fa-calendar-check text-lime-400"></i> BOOK YOUR CLEAN TODAY
+            </a>
+            <a href="#services" class="w-full sm:w-auto text-center border border-gray-300 bg-white text-gray-700 font-semibold px-8 py-4 rounded-xl text-sm transition-all shadow-sm hover:bg-gray-50">
+                Our Cleaning Services
+            </a>
+        </div>
+    </header>
+
+    <div class="bg-white border-y border-gray-100 py-6 mb-12">
+        <div class="max-w-5xl mx-auto px-4 flex flex-wrap justify-center gap-6 sm:gap-12 text-center text-gray-500">
+            <div class="flex items-center gap-2 text-xs sm:text-sm font-semibold">
+                <i class="fa-solid fa-shield-halved text-[#198754]"></i> Trusted & Reliable
+            </div>
+            <div class="flex items-center gap-2 text-xs sm:text-sm font-semibold">
+                <i class="fa-solid fa-leaf text-[#198754]"></i> Eco-Friendly Products
+            </div>
+            <div class="flex items-center gap-2 text-xs sm:text-sm font-semibold">
+                <i class="fa-solid fa-user-check text-[#198754]"></i> Trained Experts
+            </div>
+            <div class="flex items-center gap-2 text-xs sm:text-sm font-semibold">
+                <i class="fa-solid fa-clock text-[#198754]"></i> Flexible Schedules
+            </div>
+        </div>
+    </div>
+
+    <section id="services" class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-12 space-y-2">
+            <h2 class="text-3xl sm:text-4xl font-black text-gray-900 tracking-tight">Professional Services Offered</h2>
+            <div class="h-1.5 w-20 bg-gradient-to-r from-[#198754] to-lime-400 mx-auto rounded-full mt-4"></div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+            <div class="reveal bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow flex gap-4 items-start">
+                <div class="w-12 h-12 bg-green-50 rounded-xl flex items-center justify-center text-[#198754] text-xl shrink-0"><i class="fa-solid fa-window-restore"></i></div>
+                <div>
+                    <h3 class="font-bold text-gray-900 text-base mb-1">Window & Glass Cleaning</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Crystal clear, smudge-free streakless finishes for premium views.</p>
+                </div>
+            </div>
+            <div class="reveal bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow flex gap-4 items-start">
+                <div class="w-12 h-12 bg-green-50 rounded-xl flex items-center justify-center text-[#198754] text-xl shrink-0"><i class="fa-solid fa-house-chimney"></i></div>
+                <div>
+                    <h3 class="font-bold text-gray-900 text-base mb-1">Commercial & Residential</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Tailored premium ongoing cleaning builds for workspaces and homes.</p>
+                </div>
+            </div>
+            <div class="reveal bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow flex gap-4 items-start">
+                <div class="w-12 h-12 bg-green-50 rounded-xl flex items-center justify-center text-[#198754] text-xl shrink-0"><i class="fa-solid fa-trowel-bricks"></i></div>
+                <div>
+                    <h3 class="font-bold text-gray-900 text-base mb-1">Post Construction</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Deep-dive structural debris eradication and fine dust filtering setups.</p>
+                </div>
+            </div>
+            <div class="reveal bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow flex gap-4 items-start">
+                <div class="w-12 h-12 bg-green-50 rounded-xl flex items-center justify-center text-[#198754] text-xl shrink-0"><i class="fa-solid fa-chair"></i></div>
+                <div>
+                    <h3 class="font-bold text-gray-900 text-base mb-1">Upholstery & Carpet</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Advanced stain removal and deep shampoo sanitization extraction.</p>
+                </div>
+            </div>
+            <div class="reveal bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow flex gap-4 items-start">
+                <div class="w-12 h-12 bg-green-50 rounded-xl flex items-center justify-center text-[#198754] text-xl shrink-0"><i class="fa-solid fa-cake-candles"></i></div>
+                <div>
+                    <h3 class="font-bold text-gray-900 text-base mb-1">Event Cleanup</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">High efficiency setting-up support and total closing down sanitizations.</p>
+                </div>
+            </div>
+            <div class="reveal bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow flex gap-4 items-start">
+                <div class="w-12 h-12 bg-green-50 rounded-xl flex items-center justify-center text-[#198754] text-xl shrink-0"><i class="fa-solid fa-trash-can"></i></div>
+                <div>
+                    <h3 class="font-bold text-gray-900 text-base mb-1">Waste Management</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Regular waste container supply and logistical disposal management.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-0 bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100">
+            
+            <div class="lg:col-span-5 bg-[#0f5132] text-white p-8 sm:p-12 flex flex-col justify-between">
+                <div class="space-y-8">
+                    <div>
+                        <h2 class="text-3xl font-black tracking-tight mb-2">Get in Touch</h2>
+                        <p class="text-green-200 text-sm leading-relaxed">Reach out today for a custom quote tailored to your environment.</p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-white/10 rounded-xl flex items-center justify-center text-lime-400 shrink-0"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4 class="text-[11px] font-bold text-green-300 uppercase tracking-wider">Location Address</h4>
+                                <p class="text-sm mt-0.5 font-medium">Tabere Lane, Kileleshwa, Nairobi</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-white/10 rounded-xl flex items-center justify-center text-lime-400 shrink-0"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <h4 class="text-[11px] font-bold text-green-300 uppercase tracking-wider">Call / WhatsApp</h4>
+                                <p class="text-sm mt-0.5 font-medium">+254 716 153 593</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-white/10 rounded-xl flex items-center justify-center text-lime-400 shrink-0"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4 class="text-[11px] font-bold text-green-300 uppercase tracking-wider">Email Address</h4>
+                                <p class="text-sm mt-0.5 font-medium break-all">info@puliziacleaningservices.co.ke</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 p-8 sm:p-12">
+                <h3 class="text-xl font-bold text-gray-900 mb-6">Request An Estimate</h3>
+                
+                <form id="quoteForm" onsubmit="event.preventDefault(); alert('Submission Received! Our team will contact you shortly.');" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div class="space-y-1.5">
+                            <label class="text-xs font-bold text-gray-500 uppercase tracking-wide">Your Name</label>
+                            <input type="text" required class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#198754] focus:ring-1 focus:ring-[#198754] transition-all" placeholder="John Doe">
+                        </div>
+                        <div class="space-y-1.5">
+                            <label class="text-xs font-bold text-gray-500 uppercase tracking-wide">Phone Number</label>
+                            <input type="tel" required class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#198754] focus:ring-1 focus:ring-[#198754] transition-all" placeholder="+254 716 153 593">
+                        </div>
+                    </div>
+
+                    <div class="space-y-1.5">
+                        <label class="text-xs font-bold text-gray-500 uppercase tracking-wide">Target Service</label>
+                        <select class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#198754] focus:ring-1 focus:ring-[#198754] transition-all text-gray-700">
+                            <option>Window & Glass Cleaning</option>
+                            <option>Commercial Cleaning</option>
+                            <option>Residential Deep Clean</option>
+                            <option>Post Construction Clean</option>
+                            <option>Upholstery / Carpet Wash</option>
+                            <option>Garbage Disposal & Sanitary Waste</option>
+                        </select>
+                    </div>
+
+                    <div class="space-y-1.5">
+                        <label class="text-xs font-bold text-gray-500 uppercase tracking-wide">Additional Details</label>
+                        <textarea rows="4" class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#198754] focus:ring-1 focus:ring-[#198754] transition-all resize-none" placeholder="Tell us a little bit about your space..."></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-[#198754] hover:bg-[#0f5132] text-white font-bold py-3.5 rounded-xl transition-all tracking-wide text-sm shadow-md mt-2">
+                        Submit Booking Request
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-10 px-4 border-t border-gray-800 text-center md:text-left mt-8">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center justify-center gap-3">
+                <div class="w-10 h-10 bg-[#198754] rounded-xl flex items-center justify-center text-white font-bold text-lg">P</div>
+                <div class="text-left">
+                    <span class="text-white font-bold text-sm tracking-wide block">PULIZIA CLEANING</span>
+                    <span class="text-[10px] text-gray-500 font-bold block uppercase tracking-wider">Quality Assured</span>
+                </div>
+            </div>
+            <p class="text-xs font-medium text-gray-500">&copy; 2026 Pulizia Cleaning Services. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Logic
+        const menuToggleBtn = document.getElementById('menu-toggle');
+        const menuCloseBtn = document.getElementById('menu-close');
+        const mobileMenuDrawer = document.getElementById('mobile-menu');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+        function openDrawer() { mobileMenuDrawer.classList.remove('translate-x-full'); }
+        function closeDrawer() { mobileMenuDrawer.classList.add('translate-x-full'); }
+
+        menuToggleBtn.addEventListener('click', openDrawer);
+        menuCloseBtn.addEventListener('click', closeDrawer);
+        mobileNavLinks.forEach(link => link.addEventListener('click', closeDrawer));
+
+        // Scroll Animation Logic
+        const revealElements = document.querySelectorAll('.reveal');
+        function handleScrollReveal() {
+            const triggerBottom = window.innerHeight * 0.9;
+            revealElements.forEach(element => {
+                if (element.getBoundingClientRect().top < triggerBottom) {
+                    element.classList.add('active');
+                }
+            });
+        }
+        window.addEventListener('scroll', handleScrollReveal);
+        window.addEventListener('load', handleScrollReveal);
+    </script>
+</body>
+</html>
